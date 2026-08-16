@@ -14,14 +14,14 @@
 
 ## 🚀 About Me
 
-I'm **Bharath A**, a BCA student and aspiring **Full-Stack Web Developer** who enjoys turning ideas into functional, responsive and user-friendly applications.
+I'm **Bharath A**, a MCA student and aspiring **Full-Stack Web Developer** who enjoys turning ideas into functional, responsive and user-friendly applications.
 
 I enjoy working across the entire development stack — from designing interfaces to building REST APIs and managing databases.
 
 ```javascript
 const bharath = {
     role: "Full-Stack Web Developer",
-    education: "BCA",
+    education: "MCA",
     interests: [
         "Web Development",
         "UI/UX",
