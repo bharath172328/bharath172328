@@ -1,43 +1,137 @@
-# 👋 Hey, I'm Bharath A
+# 👋 Hi, I'm Bharath A
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;BCA+Student;React+%7C+Node.js+%7C+MongoDB;Building+Ideas+Into+Web+Applications" />
-</p>
+### 🎓 MCA Student | 💻 Aspiring Software Developer | 📊 Data Analytics Enthusiast
 
-<p align="center">
-  <a href="https://github.com/bharath172328">
-    <img src="https://komarev.com/ghpvc/?username=bharath172328&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-  </a>
-</p>
+I'm an MCA student passionate about building practical software solutions and exploring the world of data analytics.
+
+I enjoy learning new technologies, developing projects, solving problems, and continuously improving my technical skills. 🚀
 
 ---
 
-## 🚀 About Me
+## 🛠️ Tech Stack
 
-I'm **Bharath A**, a MCA student and aspiring **Full-Stack Web Developer** who enjoys turning ideas into functional, responsive and user-friendly applications.
+### 💻 Programming Languages
 
-I enjoy working across the entire development stack — from designing interfaces to building REST APIs and managing databases.
+* C
+* Java
+* JavaScript
+* Python
+* SQL
 
-```javascript
-const bharath = {
-    role: "Full-Stack Web Developer",
-    education: "MCA",
-    interests: [
-        "Web Development",
-        "UI/UX",
-        "Application Development",
-        "Learning New Technologies"
-    ],
-    currentlyLearning: [
-        "Advanced React",
-        "Node.js",
-        "REST APIs",
-        "Backend Development"
-    ],
-    hobbies: [
-        "⚽ Football",
-        "🎨 Drawing",
-        "📚 Reading",
-        "🎌 Anime"
-    ]
-};
+### 🌐 Web Development
+
+* HTML
+* CSS
+* JavaScript
+* React.js
+* Node.js
+* Express.js
+
+### 🗄️ Databases
+
+* MySQL
+* MongoDB
+
+### 📊 Data Analytics
+
+* SQL
+* Python
+* Excel
+* Data Visualization
+* Data Cleaning
+* Exploratory Data Analysis
+
+### 🔧 Tools
+
+* Git
+* GitHub
+* VS Code
+* Postman
+
+---
+
+## 🚀 Featured Projects
+
+### 💊 MedPlus Pharmacy
+
+A pharmacy management/application project designed to simplify pharmacy-related operations.
+
+**Technologies:** HTML, CSS, JavaScript, MySQL
+
+---
+
+### 📋 Task Manager
+
+A full-stack task management application for creating, managing and tracking tasks.
+
+**Technologies:** React.js, Node.js, Express.js, MongoDB
+
+---
+
+### 🍕 Pizza Application
+
+A modern web application for browsing and interacting with pizza products.
+
+**Technologies:** React.js, Vite, Tailwind CSS
+
+---
+
+### 🏥 Hospital Appointment System
+
+A system designed to manage patients, doctors and appointments digitally.
+
+**Technologies:** Web Development, Database
+
+---
+
+## 📊 Data Analytics
+
+I'm currently developing my skills in:
+
+* 🐍 Python for Data Analytics
+* 🗄️ SQL
+* 📊 Excel
+* 📈 Data Visualization
+* 🧹 Data Cleaning
+* 🔍 Exploratory Data Analysis
+* 📊 Power BI
+
+My goal is to combine **software development + data analytics** to build useful, data-driven applications.
+
+---
+
+## 📚 Currently Learning
+
+```text
+React.js          ███████████████████░░
+Java               ████████████████░░░░
+Python             ███████████████░░░░░
+SQL                █████████████████░░░
+Data Analytics     ██████████████░░░░░░
+```
+
+---
+
+## 🎯 Career Goal
+
+> To become a skilled software professional who can build scalable applications and use data to solve real-world problems.
+
+I'm currently looking for opportunities where I can **learn, contribute, and grow as a developer.**
+
+---
+
+## 🤝 Let's Connect
+
+* 💼 LinkedIn: www.linkedin.com/in/bharath-a-117018355
+* 🌐 Portfolio: **Add your portfolio link**
+* 📧 Email: bharath172329@gmail.com
+
+---
+
+## ⚡ Fun Fact
+
+I enjoy turning ideas into projects and learning something new every day. 🚀
+
+---
+
+⭐ **Thanks for visiting my profile!**
